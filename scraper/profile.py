@@ -18,28 +18,31 @@ EXCLUDE = re.compile(
     r"senior|\bsr\.?\b|leder|leiar|direktør|sjef\b|sjef[a-zæøå]|\bhead of|\bchief|manager|director|\bvp\b|partner\b"
     r"|professor|postdok|stipendiat|\bphd\b|ph\.d|forsker|researcher|lektor|lærer|teacher|pedagog|barnehage"
     r"|sykepleie|helsefag|helsearbeider|vernepleie|\blege\b|legevakt|psykolog|tannhels|tannlege|fysioterap|ergoterap|jordmor|omsorg|miljøterap|miljøarbeid"
-    r"|jurist|advokat|lawyer|ingeniør|engineer|elektriker|montør|tømrer|snekker|betong|\bbygg(?!evare|makker)|anlegg|maskinfører|mekaniker|sveiser|rørlegger"
+    r"|jurist|advokat|lawyer|ingeniør|engineer|elektriker|elektrikar|montør|tømrer|snekker|betong|\bbygg(?!evare|makker)|anlegg|maskinfører|mekaniker|sveiser|rørlegger"
     r"|kokk\b|servitør|renhold|vaskeri|sjåfør|driver\b|vekter|security officer|politi|\bpst\b|etterretning|fengsel|kriminalomsorg|barnevern|sosialhjelp"
     r"|prest|kirke|organist|musikk|filmkonsulent|kunstner|kunstfag|bibliotek|utvikler|developer|arkitekt|spesialrådgiver|fagansvarlig|fagleder|overlege|spesialist i"
-    r"|lærling|apprentice",
+    r"|lærling|apprentice|ansvarlig|\blead\b|\blede\b|kaptein|styrmann|matros|maskinist|cabin crew|kabinansatt|flyvert"
+    r"|medisin|jusstudent|psykologistudent|farmasi|pleie|nattevakt|\bnatt\b|\bbolig|ferievikar|sommarvikar|sommervikariat|tilkalling"
+    r"|tekniker|elint|signalanalyse|sikkerhet|security|\bsoc\b|cyber|beredskap|\bhr\b|hr-|personalrådgiver|guide\b|museum|museene|design",
     FLAGS,
 )
 
 CATEGORIES = [
-    ("Shipping", re.compile(r"shipping|chartering|befrakt|shipbrok|skipsmegl|maritim|rederi|vessel|\bport\b|havn|offshore logistics", FLAGS)),
-    ("Supply chain", re.compile(r"supply chain|forsyningskjede|forsyning|demand plan|supply plan|planlegger|\bplanner|vareforsyning|s&op", FLAGS)),
+    ("Shipping", re.compile(r"shipping|chartering|befrakt|shipbrok|skipsmegl|maritim|rederi|vessel|\bport\b|havnelogistikk|havneterminal|offshore logistics", FLAGS)),
+    ("Supply chain", re.compile(r"supply chain|forsyningskjede|forsyningsplanlegg|demand plan|supply plan|planlegger|\bplanner|vareforsyning|s&op", FLAGS)),
     ("Logistics", re.compile(r"logisti|lagerkoordinator|transportkoordinator|transportplanlegger|spedi|freight|forwarding|disponent|tolldeklarant|\btoll\b|customs|ordremedarbeider|ordrekoordinator|order (management|coordinator)|eksportkoordinator|importkoordinator", FLAGS)),
     ("Procurement", re.compile(r"innkjøp|procurement|purchas|\bbuyer|sourcing|anskaffels", FLAGS)),
     ("Finance", re.compile(r"controller|økonom\b|økonomimedarbeider|økonomikonsulent|økonomiassistent|økonomirådgiver|økonomitrainee|regnskap|accountant|accounting|finans|finance|treasury|fakturering|invoic|lønnsmedarbeider|payroll|revisor|audit|analytiker|analyst|investment|equity", FLAGS)),
-    ("Business", re.compile(r"trainee|graduate|nyutdannet|junior|business|forretning|commercial|kommersiell|operations (analyst|coordinator|associate|trainee|executive|assistant)|prosjektkoordinator|project coordinator|markedskoordinator|salgskoordinator|salgskonsulent|inside sales|sales (executive|representative|associate|coordinator)|key account|account executive|forretningsutvikl|data analyst|bi-analytiker|kundekoordinator|juniorkonsulent|junior consultant|business consultant|forretningskonsulent", FLAGS)),
+    ("Business", re.compile(r"trainee|graduate|nyutdannet|junior|business|forretning|commercial|kommersiell|operations (analyst|coordinator|associate|trainee|executive|assistant)|prosjektkoordinator|project coordinator|markedskoordinator|salgskoordinator|salgskonsulent|inside sales|sales (executive|representative|associate|coordinator)|key account|account executive|forretningsutvikl|data analyst|bi-analytiker|kundekoordinator|juniorkonsulent|junior consultant|business consultant|forretningskonsulent|administrasjonsmedarbeider|kontormedarbeider|administrative assistant|office assistant|studentmedarbeider", FLAGS)),
 ]
 
-STUDENT = re.compile(r"student|internship|\bintern\b|praktikant|praksisplass|sommerjobb|sommerstudent|sommervikar|summer (job|intern|student|internship)|deltid|part[- ]time|helgejobb|ekstrahjelp|trainee|graduate|nyutdannet", FLAGS)
+STUDENT = re.compile(r"student|internship|\bintern\b|praktikant|praksisplass|sommerjobb|sommerstudent|summer (job|intern|student|internship)|deltid|part[- ]time|helgejobb|ekstrahjelp|trainee|graduate|nyutdannet", FLAGS)
 SERVICE = re.compile(r"butikk|kassa|kasse|salgsmedarbeider|servicemedarbeider|kundeservice|kundebehandler|customer service|kundesenter|lagermedarbeider|lagerarbeider|lageransatt|terminalarbeider|plukker|ekstrahjelp|helgejobb|resepsjon|receptionist|butikkmedarbeider|varehus|dekkskift|dekkmontør", FLAGS)
 
 # Broad titles that only count when the advert text shows a business subject.
-GENERIC_TITLE = re.compile(r"konsulent|rådgiver|advisor|consultant|strategi|strategy|saksbehandler|kontormedarbeider|administrasjon|office", FLAGS)
-BUSINESS_TEXT = re.compile(r"økonomi|regnskap|budsjett|innkjøp|anskaffels|logistikk|supply chain|controlling|analyse|finans|shipping|forretning|business", FLAGS)
+GENERIC_TITLE = re.compile(r"konsulent|rådgiver|advisor|consultant|strategi|strategy|saksbehandler", FLAGS)
+# The subject must be in the title itself: advert bodies mention "økonomi" far too often.
+BUSINESS_TEXT = re.compile(r"økonomi|regnskap|budsjett|innkjøp|anskaffels|logistikk|supply chain|controlling|analyse|analytics|finans|finance|shipping|forretning|business|salg|sales|kommersiell|commercial|marked", FLAGS)
 
 NEAR_HOME_COUNTIES = {"oslo", "akershus", "viken"}
 

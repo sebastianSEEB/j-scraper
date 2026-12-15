@@ -46,7 +46,7 @@ def classify(title, text="", extent="", engagement="", counties=()):
     cats = [name for name, rx in CATEGORIES if rx.search(t)]
     if not cats and GENERIC_TITLE.search(t):
         # "Konsulent", "Rådgiver" and similar only count with a business subject.
-        if text and BUSINESS_TEXT.search(t + " " + text[:3000]):
+        if BUSINESS_TEXT.search(t):
             cats = ["Business"]
         else:
             return None
@@ -56,7 +56,9 @@ def classify(title, text="", extent="", engagement="", counties=()):
         if near_home and studentish:
             return ["Student / deltid"], "service"
         return None
-    if STUDENT.search(t) and re.search(r"student|intern|praktikant|sommerjobb|summer|trainee|graduate", t, FLAGS):
+    if re.search(r"intern|praktikant|trainee|graduate", t, FLAGS):
+        return ["Student / deltid"], "student"
+    if near_home and re.search(r"student|sommerjobb|summer job|deltid|ekstrahjelp|helgejobb", t, FLAGS):
         return ["Student / deltid"], "student"
     return None
 

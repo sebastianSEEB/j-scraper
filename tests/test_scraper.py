@@ -29,8 +29,17 @@ class Classify(unittest.TestCase):
 
     def test_generic_titles_need_business_text(self):
         self.assertIsNone(judge.classify("Konsulent kultur- og samfunnsliv", "Arrangere konserter og festivaler."))
-        self.assertIsNotNone(judge.classify("Førstekonsulent", "Du skal jobbe med regnskap og budsjett."))
+        self.assertIsNone(judge.classify("Rådgiver beredskap", "Du jobber med budsjett og økonomi."))
+        self.assertIsNotNone(judge.classify("Rådgiver økonomi og analyse"))
         self.assertIsNone(judge.classify("Rådgiver", ""))
+
+    def test_noise_seen_in_real_feed(self):
+        for t in ["Sunclass Airlines søker Cabin Crew til Oslo Lufthavn", "Ferievikarar i heimebaserte tenester, Havnahuset", "Medisinstudent/pleieassistent - Sommeren 2027",
+                  "Sterilforsyningstekniker", "Strategic Design Lead", "Østensjø Rederi søker kaptein til taubåt", "ELINT-analytikere søkes", "Innkjøpsansvarlig",
+                  "Vil du lede skiftene på vårt nye logistikksenter?", "Sommerjobb på Stiklestad", "Strategisk HR-rådgiver"]:
+            self.assertIsNone(judge.classify(t, "", "", "", ["TRØNDELAG"]), t)
+        self.assertIsNotNone(judge.classify("Sommerjobb i kundeservice", "", "", "", ["OSLO"]))
+        self.assertIsNotNone(judge.classify("Summer Interns", "", "", "", ["INNLANDET"]))
 
     def test_service_jobs_only_near_home(self):
         self.assertEqual(judge.classify("Butikkmedarbeider deltid", "", "Deltid", "", ["OSLO"])[1], "service")
