@@ -32,7 +32,7 @@ OSLO = ZoneInfo("Europe/Oslo")
 UA = "j-scraper/2.0 (+https://github.com/sebastianSEEB/j-scraper; personal job search)"
 NAV = "https://pam-stilling-feed.nav.no"
 JOBBNORGE = "https://publicapi.jobbnorge.no/v3/jobs?language=1"
-BOOTSTRAP_DAYS = 90
+BOOTSTRAP_DAYS = int(os.environ.get("BOOTSTRAP_DAYS", "90"))
 MAX_DETAILS = 5000
 LEGACY_UNDATED_DAYS = 45
 AUTO = {"nav-feed", "jobbnorge-api"}

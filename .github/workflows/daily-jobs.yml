@@ -34,9 +34,13 @@ jobs:
 
       - name: Collect jobs (preview, nothing saved)
         if: github.event_name == 'pull_request'
-        run: python scraper/collect.py --dry-run --out preview/jobs.json && node scripts/validate.mjs preview/jobs.json
+        run: |
+          python scraper/collect.py --dry-run --out preview/jobs.json
+          node scripts/validate.mjs preview/jobs.json
+          python -c "import json;[print('ROW', j['fit'][:4], j['pay']['annual'], j['pay']['basis'][:4], j.get('published'), j['source'], '|', j['title'][:70], '|', j['company'][:35], '|', j['location'][:18], '|', ','.join(j['categories'])) for j in json.load(open('preview/jobs.json'))['jobs']]"
         env:
           NAV_FEED_TOKEN: ${{ secrets.NAV_FEED_TOKEN }}
+          BOOTSTRAP_DAYS: "30"
 
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'pull_request'
