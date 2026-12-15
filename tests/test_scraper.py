@@ -89,6 +89,14 @@ def legacy(jid, deadline, first="2026-12-01", title=None):
     return {"id": jid, "title": title or jid, "company": "Firma", "location": "Oslo", "type": "Fast", "source": "FINN", "categories": ["Business"], "fit": "potential", "status": "open", "summary": "s", "requirements": "r", "url": f"https://www.finn.no/job/ad/{jid}", "deadline": deadline, "firstSeen": first, "verifiedAt": "2026-11-23T07:00:00Z"}
 
 
+class Text(unittest.TestCase):
+    def test_empty_bullets_never_give_empty_requirements(self):
+        text = judge.plain("<p><b>Kvalifikasjoner</b></p><ul><li></li><li> </li></ul>")
+        self.assertTrue(judge.requirements(text, []))
+        self.assertTrue(judge.requirements("", []))
+        self.assertTrue(judge.summary("", ""))
+
+
 class Merge(unittest.TestCase):
     def test_expired_withdrawn_and_new(self):
         today = "2026-12-15"

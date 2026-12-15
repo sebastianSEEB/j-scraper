@@ -334,6 +334,10 @@ def merge(existing, nav, nav_removed, nav_ok, jb, jb_live_ids, jb_ok, today, see
         if "pay" not in job:
             job["pay"] = judge.pay(job["title"], job.get("requirements", "") + " " + job.get("summary", ""), "")
         final.append(job)
+    for job in final:  # required text fields must never be empty
+        for field, fallback in (("title", "Uten tittel"), ("company", "Ukjent arbeidsgiver"), ("location", "Norge"), ("type", "Ikke oppgitt"), ("summary", "Se annonsen."), ("requirements", "Kravene står ikke tydelig i annonsen.")):
+            if not str(job.get(field) or "").strip():
+                job[field] = fallback
     final.sort(key=lambda j: (j.get("published") or j["firstSeen"], j["firstSeen"], j["id"]), reverse=True)
     return final, added, removed
 

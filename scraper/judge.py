@@ -106,7 +106,9 @@ def requirements(text, flags):
         if QUAL_HEAD.search(line) and len(line) < 80:
             for nxt in lines[i + 1:i + 8]:
                 if nxt.startswith("•"):
-                    picked.append(nxt.lstrip("• ").strip())
+                    item = nxt.lstrip("• ").strip()
+                    if item:
+                        picked.append(item)
                 elif picked:
                     break
                 if len(picked) >= 4:
@@ -115,15 +117,15 @@ def requirements(text, flags):
                 break
     if not picked:
         picked = [s for s in sentences(text) if re.search(r"utdanning|erfaring|education|experience|degree|grad\b", s, FLAGS)][:2]
-    base = "; ".join(picked) if picked else "Kravene står ikke tydelig i annonsen."
-    return clip(" ".join([clip(base, 320)] + flags), 500)
+    base = "; ".join(picked).strip() or "Kravene står ikke tydelig i annonsen."
+    return clip(" ".join([clip(base, 320)] + flags), 500) or "Kravene står ikke tydelig i annonsen."
 
 
 def summary(text, fallback=""):
     for s in sentences(text):
         if len(s) > 60 and not QUAL_HEAD.match(s):
             return clip(s, 240)
-    return clip(text or fallback, 240)
+    return clip(text or fallback, 240) or clip(fallback, 240) or "Se annonsen."
 
 
 _NUM = r"(?<!\d)(\d{2,3}(?:[ .\u00a0]\d{3})+|\d{5,7})(?!\d)"
