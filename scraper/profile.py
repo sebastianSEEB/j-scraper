@@ -23,14 +23,14 @@ EXCLUDE = re.compile(
     r"|prest|kirke|organist|musikk|filmkonsulent|kunstner|kunstfag|bibliotek|utvikler|developer|arkitekt|spesialrådgiver|fagansvarlig|fagleder|overlege|spesialist i"
     r"|lærling|apprentice|ansvarlig|\blead\b|\blede\b|kaptein|styrmann|matros|maskinist|cabin crew|kabinansatt|flyvert"
     r"|medisin|jusstudent|psykologistudent|farmasi|pleie|nattevakt|\bnatt\b|\bbolig|ferievikar|sommarvikar|sommervikariat|tilkalling"
-    r"|tekniker|elint|signalanalyse|sikkerhet|security|\bsoc\b|cyber|beredskap|\bhr\b|hr-|personalrådgiver|guide\b|museum|museene|design",
+    r"|sales advisor|service advisor|sales & service|kunderådgiver|erfaren|genetikk|tekniker|elint|signalanalyse|sikkerhet|security|\bsoc\b|cyber|beredskap|\bhr\b|hr-|personalrådgiver|guide\b|museum|museene|design",
     FLAGS,
 )
 
 CATEGORIES = [
     ("Shipping", re.compile(r"shipping|chartering|befrakt|shipbrok|skipsmegl|maritim|rederi|vessel|\bport\b|havnelogistikk|havneterminal|offshore logistics", FLAGS)),
     ("Supply chain", re.compile(r"supply chain|forsyningskjede|forsyningsplanlegg|demand plan|supply plan|planlegger|\bplanner|vareforsyning|s&op", FLAGS)),
-    ("Logistics", re.compile(r"logisti|lagerkoordinator|transportkoordinator|transportplanlegger|spedi|freight|forwarding|disponent|tolldeklarant|\btoll\b|customs|ordremedarbeider|ordrekoordinator|order (management|coordinator)|eksportkoordinator|importkoordinator", FLAGS)),
+    ("Logistics", re.compile(r"logisti|lagerkoordinator|transportkoordinator|transportplanlegger|\bspedi|freight|forwarding|disponent|tolldeklarant|\btoll\b|customs|ordremedarbeider|ordrekoordinator|order (management|coordinator)|eksportkoordinator|importkoordinator", FLAGS)),
     ("Procurement", re.compile(r"innkjøp|procurement|purchas|\bbuyer|sourcing|anskaffels", FLAGS)),
     ("Finance", re.compile(r"controller|økonom\b|økonomimedarbeider|økonomikonsulent|økonomiassistent|økonomirådgiver|økonomitrainee|regnskap|accountant|accounting|finans|finance|treasury|fakturering|invoic|lønnsmedarbeider|payroll|revisor|audit|analytiker|analyst|investment|equity", FLAGS)),
     ("Business", re.compile(r"trainee|graduate|nyutdannet|junior|business|forretning|commercial|kommersiell|operations (analyst|coordinator|associate|trainee|executive|assistant)|prosjektkoordinator|project coordinator|markedskoordinator|salgskoordinator|salgskonsulent|inside sales|sales (executive|representative|associate|coordinator)|key account|account executive|forretningsutvikl|data analyst|bi-analytiker|kundekoordinator|juniorkonsulent|junior consultant|business consultant|forretningskonsulent|administrasjonsmedarbeider|kontormedarbeider|administrative assistant|office assistant|studentmedarbeider", FLAGS)),

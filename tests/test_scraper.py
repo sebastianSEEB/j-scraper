@@ -41,7 +41,7 @@ class Classify(unittest.TestCase):
         self.assertIsNotNone(judge.classify("Summer Interns", "", "", "", ["INNLANDET"]))
 
     def test_only_bachelor_relevant_roles(self):
-        for t in ["Butikkmedarbeider deltid", "Butikkmedarbeider - [16.67% Stilling Kveld/Helg]", "Ekstrahjelp søkes", "Sommerjobb i kundeservice", "Hotellresepsjonist ekstrahjelp"]:
+        for t in ["Butikkmedarbeider deltid", "Butikkmedarbeider - [16.67% Stilling Kveld/Helg]", "Ekstrahjelp søkes", "Sommerjobb i kundeservice", "Hotellresepsjonist ekstrahjelp", "Deltidsekspeditør", "Telia Buskerud søker Sales Advisor (20%)", "Vi søker nå Salgs- og kunderådgiver 20% til Synsam"]:
             self.assertIsNone(judge.classify(t, "", "Deltid", "", ["OSLO"]), t)
         self.assertIsNotNone(judge.classify("Studentmedarbeider økonomi", "", "Deltid", "", ["OSLO"]))
         self.assertIsNotNone(judge.classify("Summer Internship 2027", "", "", "", ["TROMS"]))

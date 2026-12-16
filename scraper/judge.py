@@ -63,7 +63,7 @@ INTERNSHIP = re.compile(r"intern|praktikant|trainee|graduate", FLAGS)
 
 def bachelor_relevant(job):
     """False for listings saved by older rules that are not about the degree."""
-    if job.get("track") == "service":
+    if job.get("track") == "service" or EXCLUDE.search(job.get("title", "")):
         return False
     cats = job.get("categories") or []
     if cats == ["Student / deltid"] and not INTERNSHIP.search(job.get("title", "")):
