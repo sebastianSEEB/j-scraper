@@ -23,7 +23,7 @@ EXCLUDE = re.compile(
     r"|prest|kirke|organist|musikk|filmkonsulent|kunstner|kunstfag|bibliotek|utvikler|developer|arkitekt|spesialrådgiver|fagansvarlig|fagleder|overlege|spesialist i"
     r"|lærling|apprentice|ansvarlig|\blead\b|\blede\b|kaptein|styrmann|matros|maskinist|cabin crew|kabinansatt|flyvert"
     r"|medisin|jusstudent|psykologistudent|farmasi|pleie|nattevakt|\bnatt\b|\bbolig|ferievikar|sommarvikar|sommervikariat|tilkalling"
-    r"|sales advisor|service advisor|sales & service|kunderådgiver|erfaren|genetikk|tekniker|elint|signalanalyse|sikkerhet|security|\bsoc\b|cyber|beredskap|\bhr\b|hr-|personalrådgiver|guide\b|museum|museene|design",
+    r"|roofer|taktekker|gjeldsrådgiv|sales advisor|service advisor|sales & service|kunderådgiver|erfaren|genetikk|tekniker|elint|signalanalyse|sikkerhet|security|\bsoc\b|cyber|beredskap|\bhr\b|hr-|personalrådgiver|guide\b|museum|museene|design",
     FLAGS,
 )
 
@@ -81,3 +81,26 @@ HOURS_PER_YEAR = 1950  # 37.5 h x 52 weeks
 
 def annualize(unit, amount):
     return int(round(amount * (12 if unit == "month" else HOURS_PER_YEAR if unit == "hour" else 1)))
+
+
+# Places within roughly 75 km (straight line) of Nesodden. Municipalities as
+# NAV/Jobbnorge write them, plus common town names used in adverts.
+NEAR_MUNICIPALITIES = {
+    # Oslo and Akershus
+    "oslo", "nesodden", "frogn", "nordre follo", "ås", "vestby", "enebakk", "lillestrøm", "lørenskog", "rælingen",
+    "bærum", "asker", "nittedal", "gjerdrum", "ullensaker", "nannestad", "eidsvoll", "hurdal", "nes", "aurskog-høland",
+    # Østfold
+    "moss", "råde", "våler", "fredrikstad", "sarpsborg", "indre østfold", "rakkestad", "marker", "skiptvet",
+    # Buskerud
+    "drammen", "lier", "øvre eiker", "modum", "ringerike", "hole", "kongsberg", "flesberg", "sigdal", "krødsherad",
+    # Vestfold and Innlandet
+    "holmestrand", "horten", "tønsberg", "færder", "lunner", "jevnaker", "gran",
+}
+NEAR_TOWNS = {
+    "nesoddtangen", "fagerstrand", "bjørnemyr", "drøbak", "ski", "kolbotn", "langhus", "oppegård", "sofiemyr", "vinterbro",
+    "lysaker", "fornebu", "sandvika", "stabekk", "høvik", "bekkestua", "billingstad", "slependen", "hvalstad", "vollen",
+    "heggedal", "gjettum", "skøyen", "kjeller", "strømmen", "skjetten", "fjellhamar", "jessheim", "gardermoen", "kløfta",
+    "råholt", "årnes", "bjørkelangen", "hønefoss", "hokksund", "mjøndalen", "vikersund", "askim", "mysen", "spydeberg",
+    "rygge", "sande", "svelvik", "sætre", "hurum", "røyken", "slemmestad", "nærsnes", "tofte", "son", "hølen", "kongsberg",
+    "lillestrøm", "lørenskog", "nittedal", "hagan", "kirkenær", "sørumsand", "fetsund", "blystadlia", "eidsvoll verk",
+}

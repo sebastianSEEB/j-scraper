@@ -52,6 +52,21 @@ class Classify(unittest.TestCase):
         self.assertEqual((jobs, removed["irrelevant"]), ([], 1))
 
 
+class Distance(unittest.TestCase):
+    def test_near_home(self):
+        for p in ["Oslo", "OSLO", "Nordre Follo", "Lysaker", "Drammen", "Moss", "Jessheim + 1 til", "AURSKOG-HØLAND", "Tønsberg"]:
+            self.assertTrue(judge.near_home([p]), p)
+        for p in ["Bergen", "Trondheim", "Molde", "Kristiansand S", "Stavanger", "Halden", "Hamar", "Norge", ""]:
+            self.assertFalse(judge.near_home([p]), p)
+        self.assertTrue(judge.near_home(["Bergen", "Oslo"]))
+
+    def test_far_jobs_are_skipped(self):
+        far = dict(AD, uuid="far", workLocations=[{"city": "BERGEN", "municipal": "BERGEN", "county": "VESTLAND"}])
+        self.assertIsNone(collect.nav_job(far, "t"))
+        old = {"id": "finn-1", "title": "Shipping Coordinator", "location": "Molde", "categories": ["Shipping"], "deadline": "2027-01-03", "firstSeen": "2026-12-10", "url": "https://www.finn.no/job/ad/1", "company": "Brunvoll"}
+        self.assertEqual(collect.merge({"finn-1": old}, {}, set(), True, {}, set(), False, "2026-12-16", "t")[0], [])
+
+
 class Assess(unittest.TestCase):
     def test_master_required_is_stretch(self):
         fit, flags = judge.assess("Analytiker", "Du har mastergrad i økonomi. Det kreves gode analytiske evner.")

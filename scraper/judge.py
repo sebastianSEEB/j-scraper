@@ -4,7 +4,7 @@ import re
 
 from profile import (
     BACHELOR_OK, BUSINESS_TEXT, CATEGORIES, CERT, DEFAULT_PAY, EXCLUDE, FLAGS, GENERIC_TITLE,
-    LONG_EXP, MASTER, NEAR_HOME_COUNTIES, ROLE_PAY, SERVICE, SOFT, STUDENT, UNPAID, YEARS, annualize,
+    LONG_EXP, MASTER, NEAR_HOME_COUNTIES, NEAR_MUNICIPALITIES, NEAR_TOWNS, ROLE_PAY, SERVICE, SOFT, STUDENT, UNPAID, YEARS, annualize,
 )
 
 
@@ -58,12 +58,34 @@ def classify(title, text="", extent="", engagement="", counties=()):
     return None
 
 
+def _place(name):
+    n = re.sub(r"\s*\+\s*\d+\s*til$", "", (name or "").strip().lower())
+    n = re.sub(r"\s+(s|n|ø|v)$", "", n)  # "Kristiansand S"
+    return n
+
+
+def near_home(places):
+    """True when any work place is within ~75 km of Nesodden."""
+    for raw in places or []:
+        n = _place(raw)
+        if not n:
+            continue
+        if n in NEAR_MUNICIPALITIES or n in NEAR_TOWNS:
+            return True
+        parts = re.split(r"[,/()]| og | - ", n)
+        if any(p.strip() in NEAR_MUNICIPALITIES or p.strip() in NEAR_TOWNS for p in parts):
+            return True
+    return False
+
+
 INTERNSHIP = re.compile(r"intern|praktikant|trainee|graduate", FLAGS)
 
 
 def bachelor_relevant(job):
     """False for listings saved by older rules that are not about the degree."""
     if job.get("track") == "service" or EXCLUDE.search(job.get("title", "")):
+        return False
+    if not near_home(job.get("places") or [job.get("location", "")]):
         return False
     cats = job.get("categories") or []
     if cats == ["Student / deltid"] and not INTERNSHIP.search(job.get("title", "")):
