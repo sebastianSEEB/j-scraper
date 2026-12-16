@@ -284,11 +284,14 @@ def collect_jobbnorge(seen_at, log):
 
 def merge(existing, nav, nav_removed, nav_ok, jb, jb_live_ids, jb_ok, today, seen_at):
     """Combine old and new listings. Removes expired and withdrawn ads."""
-    out, removed = {}, {"expired": 0, "withdrawn": 0, "stale": 0}
+    out, removed = {}, {"expired": 0, "withdrawn": 0, "stale": 0, "irrelevant": 0}
     for job in existing.values():
         jid, collector = job["id"], job.get("collector")
         if (job.get("deadline") and job["deadline"] < today) or (job.get("expires") and job["expires"] < today) or job.get("status") == "closed":
             removed["expired"] += 1
+            continue
+        if not judge.bachelor_relevant(job):
+            removed["irrelevant"] += 1
             continue
         if collector == "nav-feed" and nav_ok:
             if jid in nav_removed:

@@ -38,13 +38,18 @@ class Classify(unittest.TestCase):
                   "Sterilforsyningstekniker", "Strategic Design Lead", "Østensjø Rederi søker kaptein til taubåt", "ELINT-analytikere søkes", "Innkjøpsansvarlig",
                   "Vil du lede skiftene på vårt nye logistikksenter?", "Sommerjobb på Stiklestad", "Strategisk HR-rådgiver"]:
             self.assertIsNone(judge.classify(t, "", "", "", ["TRØNDELAG"]), t)
-        self.assertIsNotNone(judge.classify("Sommerjobb i kundeservice", "", "", "", ["OSLO"]))
         self.assertIsNotNone(judge.classify("Summer Interns", "", "", "", ["INNLANDET"]))
 
-    def test_service_jobs_only_near_home(self):
-        self.assertEqual(judge.classify("Butikkmedarbeider deltid", "", "Deltid", "", ["OSLO"])[1], "service")
-        self.assertIsNone(judge.classify("Butikkmedarbeider deltid", "", "Deltid", "", ["TROMS"]))
-        self.assertIsNone(judge.classify("Butikkmedarbeider", "", "Heltid", "", ["OSLO"]))
+    def test_only_bachelor_relevant_roles(self):
+        for t in ["Butikkmedarbeider deltid", "Butikkmedarbeider - [16.67% Stilling Kveld/Helg]", "Ekstrahjelp søkes", "Sommerjobb i kundeservice", "Hotellresepsjonist ekstrahjelp"]:
+            self.assertIsNone(judge.classify(t, "", "Deltid", "", ["OSLO"]), t)
+        self.assertIsNotNone(judge.classify("Studentmedarbeider økonomi", "", "Deltid", "", ["OSLO"]))
+        self.assertIsNotNone(judge.classify("Summer Internship 2027", "", "", "", ["TROMS"]))
+
+    def test_old_service_listings_are_dropped(self):
+        old = {"id": "nav-x", "title": "Butikkmedarbeider Deltid (10-20%)", "categories": ["Student / deltid"], "track": "service", "deadline": "2027-01-10", "firstSeen": "2026-12-16", "collector": "nav-feed", "url": "https://arbeidsplassen.nav.no/x", "company": "Coop"}
+        jobs, _, removed = collect.merge({"nav-x": old}, {}, set(), True, {}, set(), False, "2026-12-16", "t")
+        self.assertEqual((jobs, removed["irrelevant"]), ([], 1))
 
 
 class Assess(unittest.TestCase):

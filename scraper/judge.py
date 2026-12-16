@@ -52,15 +52,25 @@ def classify(title, text="", extent="", engagement="", counties=()):
             return None
     if cats:
         return cats + (["Student / deltid"] if studentish and "Student / deltid" not in cats else []), "career"
-    if SERVICE.search(t):
-        if near_home and studentish:
-            return ["Student / deltid"], "service"
-        return None
-    if re.search(r"intern|praktikant|trainee|graduate", t, FLAGS):
-        return ["Student / deltid"], "student"
-    if near_home and re.search(r"student|sommerjobb|summer job|deltid|ekstrahjelp|helgejobb", t, FLAGS):
+    # Only roles that use the business degree: no shop, service or generic summer jobs.
+    if re.search(r"intern|praktikant|trainee|graduate", t, FLAGS) and not SERVICE.search(t):
         return ["Student / deltid"], "student"
     return None
+
+
+INTERNSHIP = re.compile(r"intern|praktikant|trainee|graduate", FLAGS)
+
+
+def bachelor_relevant(job):
+    """False for listings saved by older rules that are not about the degree."""
+    if job.get("track") == "service":
+        return False
+    cats = job.get("categories") or []
+    if cats == ["Student / deltid"] and not INTERNSHIP.search(job.get("title", "")):
+        return False
+    if SERVICE.search(job.get("title", "")) and not any(c for c in cats if c != "Student / deltid"):
+        return False
+    return True
 
 
 def assess(title, text):
