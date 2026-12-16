@@ -141,12 +141,15 @@ def nav_job(ad, seen_at):
     counties = [l.get("county") for l in locs if l.get("county")]
     extent = ad.get("extent") or ""
     engagement = ad.get("engagementtype") or ""
+    places = [x for l in locs for x in (l.get("municipal"), l.get("city")) if x]
+    if not judge.near_home(places):
+        return None
     verdict = judge.classify(title, text, extent, engagement, counties)
     if not verdict:
         return None
     cats, track = verdict
     fit, flags = judge.assess(title, text)
-    place = locs[0] if locs else {}
+    place = next((l for l in locs if judge.near_home([l.get("municipal"), l.get("city")])), locs[0] if locs else {})
     location = title_case(place.get("city") or place.get("municipal") or place.get("county") or "Norge")
     if len({(l.get("city") or l.get("municipal")) for l in locs}) > 1:
         location += f" + {len(locs) - 1} til"
@@ -176,6 +179,7 @@ def nav_job(ad, seen_at):
         "expires": expires,
         "pay": judge.pay(title, text, extent),
         "track": track,
+        "places": sorted({title_case(p) for p in places}),
         "collector": "nav-feed",
         "verifiedAt": seen_at,
     }
@@ -241,6 +245,9 @@ def collect_jobbnorge(seen_at, log):
         title = (j.get("title") or "").strip()
         locs = j.get("locations") or []
         counties = [l.get("county") for l in locs]
+        places = [x for l in locs for x in (l.get("municipality"), l.get("area")) if x]
+        if not judge.near_home(places):
+            continue
         verdict = judge.classify(title, "", j.get("jobScope") or "", j.get("jobDuration") or "", counties)
         if not verdict:
             continue
@@ -249,7 +256,7 @@ def collect_jobbnorge(seen_at, log):
         if re.search(r"rådgiver|advisor", title, judge.FLAGS):
             fit = "stretch"
             flags.append("Rådgiverstillinger i offentlig sektor krever ofte master.")
-        place = next((l for l in locs if l.get("isPrimary")), locs[0] if locs else {})
+        place = next((l for l in locs if judge.near_home([l.get("municipality"), l.get("area")])), locs[0] if locs else {})
         deadline = parse_no_date(j.get("deadline"))
         employer = j.get("department") if j.get("regardDepartmentAsEmployer") and j.get("department") else j.get("employer")
         req = "Jobbnorge viser ikke kravene i sitt åpne API. Sjekk utdanning og erfaring i annonsen."
@@ -272,6 +279,7 @@ def collect_jobbnorge(seen_at, log):
             "published": parse_no_date(j.get("publicationDate")),
             "pay": judge.pay(title, "", j.get("jobScope") or ""),
             "track": track,
+            "places": sorted(set(places)),
             "collector": "jobbnorge-api",
             "verifiedAt": seen_at,
         }
@@ -284,11 +292,14 @@ def collect_jobbnorge(seen_at, log):
 
 def merge(existing, nav, nav_removed, nav_ok, jb, jb_live_ids, jb_ok, today, seen_at):
     """Combine old and new listings. Removes expired and withdrawn ads."""
-    out, removed = {}, {"expired": 0, "withdrawn": 0, "stale": 0}
+    out, removed = {}, {"expired": 0, "withdrawn": 0, "stale": 0, "irrelevant": 0}
     for job in existing.values():
         jid, collector = job["id"], job.get("collector")
         if (job.get("deadline") and job["deadline"] < today) or (job.get("expires") and job["expires"] < today) or job.get("status") == "closed":
             removed["expired"] += 1
+            continue
+        if not judge.bachelor_relevant(job):
+            removed["irrelevant"] += 1
             continue
         if collector == "nav-feed" and nav_ok:
             if jid in nav_removed:

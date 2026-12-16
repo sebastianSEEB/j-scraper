@@ -38,13 +38,33 @@ class Classify(unittest.TestCase):
                   "Sterilforsyningstekniker", "Strategic Design Lead", "Østensjø Rederi søker kaptein til taubåt", "ELINT-analytikere søkes", "Innkjøpsansvarlig",
                   "Vil du lede skiftene på vårt nye logistikksenter?", "Sommerjobb på Stiklestad", "Strategisk HR-rådgiver"]:
             self.assertIsNone(judge.classify(t, "", "", "", ["TRØNDELAG"]), t)
-        self.assertIsNotNone(judge.classify("Sommerjobb i kundeservice", "", "", "", ["OSLO"]))
         self.assertIsNotNone(judge.classify("Summer Interns", "", "", "", ["INNLANDET"]))
 
-    def test_service_jobs_only_near_home(self):
-        self.assertEqual(judge.classify("Butikkmedarbeider deltid", "", "Deltid", "", ["OSLO"])[1], "service")
-        self.assertIsNone(judge.classify("Butikkmedarbeider deltid", "", "Deltid", "", ["TROMS"]))
-        self.assertIsNone(judge.classify("Butikkmedarbeider", "", "Heltid", "", ["OSLO"]))
+    def test_only_bachelor_relevant_roles(self):
+        for t in ["Butikkmedarbeider deltid", "Butikkmedarbeider - [16.67% Stilling Kveld/Helg]", "Ekstrahjelp søkes", "Sommerjobb i kundeservice", "Hotellresepsjonist ekstrahjelp", "Deltidsekspeditør", "Telia Buskerud søker Sales Advisor (20%)", "Vi søker nå Salgs- og kunderådgiver 20% til Synsam"]:
+            self.assertIsNone(judge.classify(t, "", "Deltid", "", ["OSLO"]), t)
+        self.assertIsNotNone(judge.classify("Studentmedarbeider økonomi", "", "Deltid", "", ["OSLO"]))
+        self.assertIsNotNone(judge.classify("Summer Internship 2027", "", "", "", ["TROMS"]))
+
+    def test_old_service_listings_are_dropped(self):
+        old = {"id": "nav-x", "title": "Butikkmedarbeider Deltid (10-20%)", "categories": ["Student / deltid"], "track": "service", "deadline": "2027-01-10", "firstSeen": "2026-12-16", "collector": "nav-feed", "url": "https://arbeidsplassen.nav.no/x", "company": "Coop"}
+        jobs, _, removed = collect.merge({"nav-x": old}, {}, set(), True, {}, set(), False, "2026-12-16", "t")
+        self.assertEqual((jobs, removed["irrelevant"]), ([], 1))
+
+
+class Distance(unittest.TestCase):
+    def test_near_home(self):
+        for p in ["Oslo", "OSLO", "Nordre Follo", "Lysaker", "Drammen", "Moss", "Jessheim + 1 til", "AURSKOG-HØLAND", "Tønsberg"]:
+            self.assertTrue(judge.near_home([p]), p)
+        for p in ["Bergen", "Trondheim", "Molde", "Kristiansand S", "Stavanger", "Halden", "Hamar", "Norge", ""]:
+            self.assertFalse(judge.near_home([p]), p)
+        self.assertTrue(judge.near_home(["Bergen", "Oslo"]))
+
+    def test_far_jobs_are_skipped(self):
+        far = dict(AD, uuid="far", workLocations=[{"city": "BERGEN", "municipal": "BERGEN", "county": "VESTLAND"}])
+        self.assertIsNone(collect.nav_job(far, "t"))
+        old = {"id": "finn-1", "title": "Shipping Coordinator", "location": "Molde", "categories": ["Shipping"], "deadline": "2027-01-03", "firstSeen": "2026-12-10", "url": "https://www.finn.no/job/ad/1", "company": "Brunvoll"}
+        self.assertEqual(collect.merge({"finn-1": old}, {}, set(), True, {}, set(), False, "2026-12-16", "t")[0], [])
 
 
 class Assess(unittest.TestCase):
