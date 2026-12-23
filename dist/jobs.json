@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T11:50:42Z",
+  "updatedAt": "2026-12-23T11:40:14Z",
   "sources": [
     {
       "name": "NAV Arbeidsplassen",
       "status": "Automatisk daglig",
-      "note": "Offisiell NAV-stillingsfeed (offentlig token). 1634 endrede annonser sjekket, 13 relevante oppdatert, 4 fjernet som inaktive. Inkluderer de fleste offentlige annonser i Norge, men ikke annonser som bare ligger på FINN."
+      "note": "Offisiell NAV-stillingsfeed (offentlig token). 1150 endrede annonser sjekket, 9 relevante oppdatert, 2 fjernet som inaktive. Inkluderer de fleste offentlige annonser i Norge, men ikke annonser som bare ligger på FINN."
     },
     {
       "name": "Jobbnorge",
       "status": "Automatisk daglig",
-      "note": "Åpent Jobbnorge-API: alle 1586 aktive annonser sjekket, 10 relevante. API-et gir ikke annonsetekst, så krav og lønn er ikke lest ut."
+      "note": "Åpent Jobbnorge-API: alle 1636 aktive annonser sjekket, 10 relevante. API-et gir ikke annonsetekst, så krav og lønn er ikke lest ut."
     },
     {
       "name": "FINN, LinkedIn og arbeidsgiversider",
@@ -18,6 +18,181 @@
     }
   ],
   "jobs": [
+    {
+      "id": "nav-b281267f-4c82-4cd2-b811-609e79569330",
+      "title": "Har du sans for tall og orden i regnskapet? Jula Norge søker regnskapsmedarbeider!",
+      "company": "Jula",
+      "location": "Lørenskog",
+      "type": "Vikariat · Heltid · Privat",
+      "source": "NAV",
+      "categories": [
+        "Finance"
+      ],
+      "fit": "potential",
+      "status": "open",
+      "summary": "Bak Julas ustoppelige reise ligger det mye godt arbeid og selvfølgelig et regnskap som skal gå opp!",
+      "requirements": "Relevant utdanning innen økonomi, regnskap eller revisjon.; Erfaring kan kompensere for manglende formell utdanning.",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b281267f-4c82-4cd2-b811-609e79569330",
+      "deadline": "2027-01-17",
+      "published": "2026-12-22",
+      "expires": "2027-01-17",
+      "pay": {
+        "annual": 500000,
+        "amount": 500000,
+        "low": null,
+        "high": null,
+        "unit": "year",
+        "basis": "estimated",
+        "note": "Estimat: typisk nivå for regnskap/økonomimedarbeider i Norge. Ikke oppgitt i annonsen."
+      },
+      "track": "career",
+      "places": [
+        "Lørenskog"
+      ],
+      "collector": "nav-feed",
+      "verifiedAt": "2026-12-23T11:40:14Z",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "nav-a64ea618-c163-4177-ab38-97709a7a2a9a",
+      "title": "Statsautorisert revisor søkes – spennende etableringsmulighet i Oslo",
+      "company": "Computa  AS",
+      "location": "Oslo",
+      "type": "Fast · Heltid · Privat",
+      "source": "NAV",
+      "categories": [
+        "Finance"
+      ],
+      "fit": "stretch",
+      "status": "open",
+      "summary": "Vi søker en erfaren, engasjert og ambisiøs statsautorisert revisor som ønsker å ta en sentral rolle i etableringen og utviklingen av et nytt revisjonsselskap på Vinderen i Oslo.",
+      "requirements": "Solid erfaring fra revisjonsvirksomhet i Norge.; Erfaring med oppdragsansvar, kundeansvar og ledelse er en fordel. Ber om lang/solid erfaring. Krever autorisasjon/fagbrev/sertifikat. Søknadsfrist: Snarest.",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/a64ea618-c163-4177-ab38-97709a7a2a9a",
+      "deadline": null,
+      "published": "2026-12-22",
+      "expires": "2027-01-12",
+      "pay": {
+        "annual": 510000,
+        "amount": 510000,
+        "low": null,
+        "high": null,
+        "unit": "year",
+        "basis": "estimated",
+        "note": "Estimat: typisk nivå for kontorstilling, nyutdannet i Norge. Ikke oppgitt i annonsen."
+      },
+      "track": "career",
+      "places": [
+        "Oslo"
+      ],
+      "collector": "nav-feed",
+      "verifiedAt": "2026-12-23T11:40:14Z",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "nav-6962dd39-76d1-4350-a1a0-5b23a2d66ef1",
+      "title": "Brenner du for mennesker, høyt tempo og sterke resultater? Bli vår nye Junior advisor!",
+      "company": "Randstad Norway AS",
+      "location": "Oslo",
+      "type": "Fast · Heltid · Privat",
+      "source": "NAV",
+      "categories": [
+        "Business"
+      ],
+      "fit": "potential",
+      "status": "open",
+      "summary": "Randstad Care opplever stor etterspørsel etter våre bemanningsløsninger til helsevesenet.",
+      "requirements": "Kommersielt driv: Forretningsforståelse, kremmerånd og dokumentert motivasjon for å skape resultater. Du trives i et tverrfaglig miljø og samarbeider gjerne på tvers av fagområder.; Relevant erfaring: Bakgrunn fra salg (gjerne relasjonelt salg), aktiv kandidatsourcing eller krevende drifts-/servicemiljøer. Du er vant…",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/6962dd39-76d1-4350-a1a0-5b23a2d66ef1",
+      "deadline": "2027-01-21",
+      "published": "2026-12-22",
+      "expires": "2027-01-21",
+      "pay": {
+        "annual": 560000,
+        "amount": 560000,
+        "low": null,
+        "high": null,
+        "unit": "year",
+        "basis": "estimated",
+        "note": "Estimat: typisk nivå for konsulent/rådgiver i Norge. Ikke oppgitt i annonsen."
+      },
+      "track": "career",
+      "places": [
+        "Oslo"
+      ],
+      "collector": "nav-feed",
+      "verifiedAt": "2026-12-23T11:40:14Z",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "nav-4e2c2c42-dc2c-4316-970e-b7f1e1c8371e",
+      "title": "Vil du utvikle fremtidens helselogistikk sammen med klinikken",
+      "company": "Diagnostikk og teknologidivisjone, Medisinsk teknologi og e-helse avdeling",
+      "location": "Lørenskog",
+      "type": "Fast · Heltid · Offentlig",
+      "source": "NAV",
+      "categories": [
+        "Logistics"
+      ],
+      "fit": "potential",
+      "status": "open",
+      "summary": "På Akershus universitetssykehus ønsker vi å gjøre hverdagen enklere for ansatte og pasienter.",
+      "requirements": "Relevant høyskole- eller universitetsutdanning.; Minst fem års praktisk erfaring fra relevant virksomhet.; God forståelse for helseforetakets virksomhet.; Personlig egnethet for stillingen.",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4e2c2c42-dc2c-4316-970e-b7f1e1c8371e",
+      "deadline": "2027-01-24",
+      "published": "2026-12-22",
+      "expires": "2027-01-24",
+      "pay": {
+        "annual": 520000,
+        "amount": 520000,
+        "low": null,
+        "high": null,
+        "unit": "year",
+        "basis": "estimated",
+        "note": "Estimat: typisk nivå for logistikkoordinator i Norge. Ikke oppgitt i annonsen."
+      },
+      "track": "career",
+      "places": [
+        "Lørenskog"
+      ],
+      "collector": "nav-feed",
+      "verifiedAt": "2026-12-23T11:40:14Z",
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "nav-26d8f36d-eec5-4eec-a58d-9fae41809d62",
+      "title": "Vil du utvikle teknologien som beskytter fremtidens maritime forsvar?",
+      "company": "Kongsberg Gruppen Kongsberg Defence & Aerospace - Defence Systems - Naval Systems",
+      "location": "Kongsberg",
+      "type": "Fast · Heltid · Privat",
+      "source": "NAV",
+      "categories": [
+        "Shipping"
+      ],
+      "fit": "potential",
+      "status": "open",
+      "summary": "Vil du jobbe med noen av verdens mest komplekse teknologiske systemer og bidra til å styrke Norges forsvarsevne?",
+      "requirements": "Vi ønsker at du deler erfaringene og ideene dine med kollegaene dine, samtidig som du får utvikle din egen kompetanse.; Vi ser etter deg som har en teknisk bachelor- eller mastergrad, for eksempel innen kybernetikk, elektronikk, mekatronikk eller andre tekniske fagområder. Master nevnes, men bachelor ser ut til å holde.",
+      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/26d8f36d-eec5-4eec-a58d-9fae41809d62",
+      "deadline": "2027-01-12",
+      "published": "2026-12-22",
+      "expires": "2027-01-12",
+      "pay": {
+        "annual": 570000,
+        "amount": 570000,
+        "low": null,
+        "high": null,
+        "unit": "year",
+        "basis": "estimated",
+        "note": "Estimat: typisk nivå for shipping/operations i Norge. Ikke oppgitt i annonsen."
+      },
+      "track": "career",
+      "places": [
+        "Kongsberg"
+      ],
+      "collector": "nav-feed",
+      "verifiedAt": "2026-12-23T11:40:14Z",
+      "firstSeen": "2026-12-23"
+    },
     {
       "id": "nav-b390a177-26e4-4770-85bb-2b4030e065da",
       "title": "Prosjektcontroller - forskningsprosjekter",
@@ -50,7 +225,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -86,7 +261,7 @@
         "Tønsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -121,7 +296,7 @@
         "Fredrikstad"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -156,7 +331,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -191,7 +366,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -226,7 +401,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -262,7 +437,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -299,7 +474,7 @@
         "Skedsmokorset"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -337,7 +512,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -372,7 +547,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -408,7 +583,7 @@
         "Skedsmokorset"
       ],
       "collector": "jobbnorge-api",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -444,7 +619,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -479,7 +654,7 @@
         "Kongsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -514,7 +689,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -549,7 +724,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -584,7 +759,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -619,7 +794,7 @@
         "Eidsvoll"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -654,7 +829,7 @@
         "Ullensaker"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -690,7 +865,7 @@
         "Skedsmokorset"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -726,7 +901,7 @@
         "Ski"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -761,7 +936,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -796,7 +971,7 @@
         "Kongsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -831,7 +1006,7 @@
         "Fredrikstad"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -867,7 +1042,7 @@
         "Lillestrøm"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -902,7 +1077,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -937,7 +1112,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -969,7 +1144,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1001,7 +1176,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1033,7 +1208,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1069,7 +1244,7 @@
         "Lillestrøm"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1104,7 +1279,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1136,7 +1311,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1168,7 +1343,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1200,7 +1375,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1232,42 +1407,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "nav-f34970dc-5fef-4b1b-bb86-05ca5a5727ae",
-      "title": "Account Executive",
-      "company": "Idura",
-      "location": "Oslo",
-      "type": "Fast · Heltid · Privat",
-      "source": "NAV",
-      "categories": [
-        "Business"
-      ],
-      "fit": "stretch",
-      "status": "open",
-      "summary": "Idura is looking for a Norway-based Account Executive to join our team.",
-      "requirements": "You’ll be a key part of the sales team, making sure every customer gets a great experience with Idura.; • 4+ years of experience in B2B Sales, Account Manager or Business Development Ber om minst 4 års erfaring. Søknadsfrist: Snarest.",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/f34970dc-5fef-4b1b-bb86-05ca5a5727ae",
-      "deadline": null,
-      "published": "2026-12-15",
-      "expires": "2027-03-09",
-      "pay": {
-        "annual": 470000,
-        "amount": 470000,
-        "low": null,
-        "high": null,
-        "unit": "year",
-        "basis": "estimated",
-        "note": "Estimat: typisk nivå for salg/kundeservice i Norge. Ikke oppgitt i annonsen."
-      },
-      "track": "career",
-      "places": [
-        "Oslo"
-      ],
-      "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1299,7 +1439,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1331,7 +1471,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1363,7 +1503,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1395,7 +1535,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1427,7 +1567,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1462,7 +1602,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1494,7 +1634,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1526,7 +1666,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1558,7 +1698,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1590,7 +1730,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1622,7 +1762,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1657,7 +1797,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1689,7 +1829,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1721,7 +1861,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1753,7 +1893,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1785,7 +1925,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1817,7 +1957,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1849,7 +1989,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1881,7 +2021,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1913,7 +2053,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1945,7 +2085,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1977,7 +2117,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2009,7 +2149,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2041,7 +2181,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2073,7 +2213,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2105,7 +2245,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2138,7 +2278,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2170,7 +2310,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2202,7 +2342,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2234,7 +2374,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2266,7 +2406,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2299,7 +2439,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2332,7 +2472,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2364,7 +2504,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2397,7 +2537,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2430,7 +2570,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2461,8 +2601,12 @@
         "note": "Estimat: typisk nivå for regnskap/økonomimedarbeider i Norge. Ikke oppgitt i annonsen."
       },
       "track": "career",
+      "places": [
+        "Bærum",
+        "Fornebu"
+      ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2493,8 +2637,11 @@
         "note": "Estimat: typisk nivå for regnskap/økonomimedarbeider i Norge. Ikke oppgitt i annonsen."
       },
       "track": "career",
+      "places": [
+        "Oslo"
+      ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2525,8 +2672,12 @@
         "note": "Estimat: typisk nivå for regnskap/økonomimedarbeider i Norge. Ikke oppgitt i annonsen."
       },
       "track": "career",
+      "places": [
+        "Bærum",
+        "Fornebu"
+      ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2558,7 +2709,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2590,7 +2741,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2622,7 +2773,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2654,7 +2805,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2686,7 +2837,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2721,7 +2872,7 @@
         "Trondheim"
       ],
       "collector": "jobbnorge-api",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2754,7 +2905,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2786,7 +2937,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2818,7 +2969,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2853,7 +3004,7 @@
         "Lillestrøm"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -2885,7 +3036,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2917,7 +3068,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3009,7 +3160,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3042,7 +3193,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3074,7 +3225,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3106,7 +3257,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3138,7 +3289,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3232,41 +3383,6 @@
       }
     },
     {
-      "id": "nav-4c2c4612-6b88-41c7-bc59-d9694156eccd",
-      "title": "Salgskonsulent innen Telefoni B2B",
-      "company": "Me Group As",
-      "location": "Oslo",
-      "type": "Fast · Heltid · Privat",
-      "source": "NAV",
-      "categories": [
-        "Business"
-      ],
-      "fit": "potential",
-      "status": "open",
-      "summary": "Me Group AS søker engasjert salgskonsulent til kontoret i Oslo.",
-      "requirements": "Kravene står ikke tydelig i annonsen.",
-      "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4c2c4612-6b88-41c7-bc59-d9694156eccd",
-      "deadline": "2026-12-22",
-      "published": "2026-11-05",
-      "expires": "2026-12-22",
-      "pay": {
-        "annual": 560000,
-        "amount": 560000,
-        "low": null,
-        "high": null,
-        "unit": "year",
-        "basis": "estimated",
-        "note": "Estimat: typisk nivå for konsulent/rådgiver i Norge. Ikke oppgitt i annonsen."
-      },
-      "track": "career",
-      "places": [
-        "Oslo"
-      ],
-      "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "nav-7e07abe5-e3c9-4055-8340-fea363e8a6f2",
       "title": "Summer Internship 2027 - bruk kunnskapen din til å løse utfordringer som betyr noe!",
       "company": "Statsbygg",
@@ -3295,7 +3411,7 @@
       },
       "track": "student",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3327,7 +3443,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3359,7 +3475,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3391,7 +3507,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3423,7 +3539,7 @@
       },
       "track": "student",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3455,7 +3571,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-22T11:50:42Z",
+      "verifiedAt": "2026-12-23T11:40:14Z",
       "firstSeen": "2026-12-16"
     }
   ]
