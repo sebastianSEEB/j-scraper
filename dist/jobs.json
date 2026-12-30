@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T12:51:18Z",
+  "updatedAt": "2026-12-30T12:01:52Z",
   "sources": [
     {
       "name": "NAV Arbeidsplassen",
       "status": "Automatisk daglig",
-      "note": "Offisiell NAV-stillingsfeed (offentlig token). 701 endrede annonser sjekket, 3 relevante oppdatert, 3 fjernet som inaktive. Inkluderer de fleste offentlige annonser i Norge, men ikke annonser som bare ligger på FINN."
+      "note": "Offisiell NAV-stillingsfeed (offentlig token). 515 endrede annonser sjekket, 2 relevante oppdatert, 0 fjernet som inaktive. Inkluderer de fleste offentlige annonser i Norge, men ikke annonser som bare ligger på FINN."
     },
     {
       "name": "Jobbnorge",
       "status": "Automatisk daglig",
-      "note": "Åpent Jobbnorge-API: alle 1670 aktive annonser sjekket, 9 relevante. API-et gir ikke annonsetekst, så krav og lønn er ikke lest ut."
+      "note": "Åpent Jobbnorge-API: alle 1668 aktive annonser sjekket, 9 relevante. API-et gir ikke annonsetekst, så krav og lønn er ikke lest ut."
     },
     {
       "name": "FINN, LinkedIn og arbeidsgiversider",
       "status": "Ikke automatisk",
-      "note": "FINN og LinkedIn forbyr automatisk innhenting, så de skrapes ikke. 4 tidligere manuelt funnede annonser ligger igjen til fristen går ut (uten frist: fjernes etter 45 dager). Mange FINN-annonser ligger også på NAV og kommer med derfra."
+      "note": "FINN og LinkedIn forbyr automatisk innhenting, så de skrapes ikke. 3 tidligere manuelt funnede annonser ligger igjen til fristen går ut (uten frist: fjernes etter 45 dager). Mange FINN-annonser ligger også på NAV og kommer med derfra."
     }
   ],
   "jobs": [
@@ -50,7 +50,7 @@
         "Drammen"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-29"
     },
     {
@@ -93,7 +93,7 @@
         "Trondheim"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-28"
     },
     {
@@ -128,7 +128,7 @@
         "Bærum"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-28"
     },
     {
@@ -163,7 +163,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-28"
     },
     {
@@ -199,7 +199,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-25"
     },
     {
@@ -234,7 +234,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-24"
     },
     {
@@ -270,7 +270,7 @@
         "Fornebu"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-24"
     },
     {
@@ -306,7 +306,7 @@
         "Fornebu"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-24"
     },
     {
@@ -341,7 +341,7 @@
         "Lørenskog"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-23"
     },
     {
@@ -376,7 +376,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-23"
     },
     {
@@ -411,7 +411,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-23"
     },
     {
@@ -446,7 +446,7 @@
         "Lørenskog"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-23"
     },
     {
@@ -481,7 +481,7 @@
         "Kongsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-23"
     },
     {
@@ -516,7 +516,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -552,7 +552,7 @@
         "Tønsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -587,7 +587,7 @@
         "Fredrikstad"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -622,7 +622,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -657,7 +657,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-22"
     },
     {
@@ -692,7 +692,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -728,7 +728,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -765,7 +765,7 @@
         "Skedsmokorset"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -803,7 +803,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -838,7 +838,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -874,7 +874,7 @@
         "Skedsmokorset"
       ],
       "collector": "jobbnorge-api",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -910,7 +910,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-21"
     },
     {
@@ -945,7 +945,7 @@
         "Kongsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -980,7 +980,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1015,7 +1015,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1050,7 +1050,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-19"
     },
     {
@@ -1085,7 +1085,7 @@
         "Eidsvoll"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1120,7 +1120,7 @@
         "Ullensaker"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1156,7 +1156,7 @@
         "Skedsmokorset"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1192,7 +1192,7 @@
         "Ski"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1227,7 +1227,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1262,7 +1262,7 @@
         "Kongsberg"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1297,7 +1297,7 @@
         "Fredrikstad"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -1333,7 +1333,7 @@
         "Lillestrøm"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -1368,7 +1368,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -1403,7 +1403,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-17"
     },
     {
@@ -1435,7 +1435,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1467,7 +1467,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1499,7 +1499,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1535,7 +1535,7 @@
         "Lillestrøm"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1570,7 +1570,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1602,7 +1602,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1634,7 +1634,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1666,7 +1666,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1698,7 +1698,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1730,7 +1730,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1762,7 +1762,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1794,7 +1794,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1826,7 +1826,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1858,7 +1858,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1893,7 +1893,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1925,7 +1925,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1957,7 +1957,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -1989,7 +1989,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2021,7 +2021,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2029,7 +2029,7 @@
       "title": "Supply Chain Planner ARK Bokhandel",
       "company": "ARK Bokhandel",
       "location": "Oslo",
-      "type": "Vikariat · Heltid · Privat",
+      "type": "Vikariat · Heltid",
       "source": "NAV",
       "categories": [
         "Supply chain"
@@ -2037,11 +2037,11 @@
       "fit": "potential",
       "status": "open",
       "summary": "Som Supply Chain Planner (forsyningsplanlegger) i ARK har du ansvar for å optimere vareflyten fra leverandør til kunde gjennom prognostisering, lagerstyring og planlegging.",
-      "requirements": "Utdanning: Master- eller bachelor innen logistikk, Supply Chain Management eller økonomi (relevant erfaring kan kompensere for manglende formell utdanning).; Erfaring: Ønskelig med erfaring fra tilsvarende roller i detaljhandelen; Systemforståelse: Erfaring med planlegging- og ERP-systemer (f.eks. SAP) og gode… Søknadsfrist: Snarest.",
+      "requirements": "Utdanning: Master- eller bachelor innen logistikk, Supply Chain Management eller økonomi (relevant erfaring kan kompensere for manglende formell utdanning).; Erfaring: Ønskelig med erfaring fra tilsvarende roller i detaljhandelen; Systemforståelse: Erfaring med planlegging- og ERP-systemer (f.eks. SAP) og gode…",
       "url": "https://arbeidsplassen.nav.no/stillinger/stilling/025ac11a-cc1d-4f9a-982e-2e9b250fe569",
       "deadline": null,
       "published": "2026-12-14",
-      "expires": "2027-01-14",
+      "expires": "2027-01-29",
       "pay": {
         "annual": 560000,
         "amount": 560000,
@@ -2052,8 +2052,11 @@
         "note": "Estimat: typisk nivå for supply chain / planlegger i Norge. Ikke oppgitt i annonsen."
       },
       "track": "career",
+      "places": [
+        "Oslo"
+      ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2088,7 +2091,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-18"
     },
     {
@@ -2120,7 +2123,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2152,7 +2155,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2184,7 +2187,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2216,7 +2219,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2248,7 +2251,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2280,7 +2283,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2312,7 +2315,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2344,7 +2347,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2376,7 +2379,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2408,7 +2411,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2440,7 +2443,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2472,7 +2475,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2504,7 +2507,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2537,7 +2540,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2569,7 +2572,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2601,7 +2604,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2633,7 +2636,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2666,7 +2669,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2699,7 +2702,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2731,7 +2734,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2764,7 +2767,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2797,7 +2800,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2829,7 +2832,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2861,7 +2864,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2893,7 +2896,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2928,7 +2931,7 @@
         "Oslo"
       ],
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2963,7 +2966,7 @@
         "Trondheim"
       ],
       "collector": "jobbnorge-api",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -2996,7 +2999,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3028,7 +3031,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3060,7 +3063,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3092,7 +3095,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3124,7 +3127,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3216,7 +3219,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3249,7 +3252,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3281,7 +3284,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3313,7 +3316,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3347,36 +3350,6 @@
       }
     },
     {
-      "id": "linkedin-4482126280",
-      "title": "Junior Business Analyst · Customer Portfolio Management",
-      "company": "GlobalConnect",
-      "location": "Oslo / Fornebu",
-      "type": "Full-time · Graduate / junior",
-      "source": "LinkedIn",
-      "categories": [
-        "Business",
-        "Operations"
-      ],
-      "fit": "potential",
-      "status": "open",
-      "summary": "Analyse Nordic B2B customer and commercial performance, build dashboards and customer segments, and improve data quality with support from an experienced analyst mentor.",
-      "requirements": "Relevant data/analytics education OR 1–2 years of relevant experience; no mandatory master's or employment history for the education route. Solid SQL, Excel, Power BI and a concrete AI-use example from studies/work required. Business English; at least three office days weekly. No visa sponsorship or relocation package. Deadline not stated; public ad accepts applications.",
-      "url": "https://no.linkedin.com/jobs/view/junior-business-analyst-%E2%80%93-customer-portfolio-management-at-globalconnect-4482126280",
-      "deadline": null,
-      "firstSeen": "2026-11-14",
-      "verifiedAt": "2026-11-14T06:59:04Z",
-      "published": "2026-11-14",
-      "pay": {
-        "annual": 580000,
-        "amount": 580000,
-        "low": null,
-        "high": null,
-        "unit": "year",
-        "basis": "estimated",
-        "note": "Estimat: typisk nivå for junior analytiker/controller i Norge. Ikke oppgitt i annonsen."
-      }
-    },
-    {
       "id": "nav-7e07abe5-e3c9-4055-8340-fea363e8a6f2",
       "title": "Summer Internship 2027 - bruk kunnskapen din til å løse utfordringer som betyr noe!",
       "company": "Statsbygg",
@@ -3405,7 +3378,7 @@
       },
       "track": "student",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3437,7 +3410,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3469,7 +3442,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3501,7 +3474,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3533,7 +3506,7 @@
       },
       "track": "student",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     },
     {
@@ -3565,7 +3538,7 @@
       },
       "track": "career",
       "collector": "nav-feed",
-      "verifiedAt": "2026-12-29T12:51:18Z",
+      "verifiedAt": "2026-12-30T12:01:52Z",
       "firstSeen": "2026-12-16"
     }
   ]
